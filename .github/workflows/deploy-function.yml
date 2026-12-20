@@ -103,7 +103,7 @@ jobs:
     runs-on: ubuntu-26.04
     needs: next-versions
     if: always()
-    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:a896ff5d9018cf4c39cb99698e9101debd365585adffbb6116a2a41d4b54acb1
+    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:cd7ee0b97f30a458202742ced4b25b23e1825bfeff04ed1f803387bd4e8990f2
     continue-on-error: false
     strategy:
       fail-fast: false
