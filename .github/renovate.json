@@ -61,6 +61,20 @@
             "matchUpdateTypes": [
                 "lockFileMaintenance"
             ]
+        },
+        {
+            "description": "Keep CI on the same image as the devcontainer: automerge digest updates of the CI image",
+            "automerge": true,
+            "automergeType": "branch",
+            "matchDatasources": [
+                "docker"
+            ],
+            "matchPackageNames": [
+                "ghcr.io/globe-swiss/phaenonet-functions-ci"
+            ],
+            "matchUpdateTypes": [
+                "digest"
+            ]
         }
     ]
 }

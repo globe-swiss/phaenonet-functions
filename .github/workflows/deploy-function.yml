@@ -103,7 +103,7 @@ jobs:
     runs-on: ubuntu-26.04
     needs: next-versions
     if: always()
-    container: globeswiss/cloud-sdk:py3.12.12-554.0.0@sha256:3db9a24c68fdafd462600db739da909cbb17eca502828f4d3696a9c2d0484790
+    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:a896ff5d9018cf4c39cb99698e9101debd365585adffbb6116a2a41d4b54acb1
     continue-on-error: false
     strategy:
       fail-fast: false

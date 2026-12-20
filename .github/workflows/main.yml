@@ -18,13 +18,11 @@ jobs:
       contents: read # checkout
       pull-requests: write # reviewdog
     runs-on: ubuntu-26.04
-    container: globeswiss/cloud-sdk:py3.12.12-554.0.0@sha256:3db9a24c68fdafd462600db739da909cbb17eca502828f4d3696a9c2d0484790
+    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:a896ff5d9018cf4c39cb99698e9101debd365585adffbb6116a2a41d4b54acb1
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Install uv
-        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Sync dev dependencies
         run: uv sync
       - name: Check requirements file
@@ -50,13 +48,13 @@ jobs:
       id-token: write # codecov oidc
       contents: read # checkout
     runs-on: ubuntu-26.04
-    container: globeswiss/cloud-sdk:py3.12.12-554.0.0@sha256:3db9a24c68fdafd462600db739da909cbb17eca502828f4d3696a9c2d0484790
+    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:a896ff5d9018cf4c39cb99698e9101debd365585adffbb6116a2a41d4b54acb1
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Install uv
-        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Tool versions
+        run: python -V; uv -V; gcloud -v; node -v
       - name: Sync dev dependencies
         run: uv sync
       - name: Run pytest

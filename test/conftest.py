@@ -107,13 +107,6 @@ def deploy_yaml():
 
 
 @pytest.fixture
-def main_yaml():
-    return yaml.dirty_load(
-        readfile(".github/workflows/main.yml"), allow_flow_style=True
-    )
-
-
-@pytest.fixture
 def matrix_includes(deploy_yaml):
     return deploy_yaml["jobs"]["deploy"]["strategy"]["matrix"]["include"]
 
