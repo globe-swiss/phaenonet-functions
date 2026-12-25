@@ -14,7 +14,7 @@ jobs:
     permissions:
       contents: write # commit changes to PR branch
     runs-on: ubuntu-26.04
-    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:cd7ee0b97f30a458202742ced4b25b23e1825bfeff04ed1f803387bd4e8990f2
+    container: ghcr.io/globe-swiss/phaenonet-functions-ci:latest@sha256:f8682e5bfe37b3a02620371147ea6393a21aaef7e7fb896b79e65e23fda5bb7c
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
